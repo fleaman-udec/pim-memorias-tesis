@@ -176,5 +176,44 @@ Desarrollar procedimiento para integrar video y audio en la medición de vibraci
 #### Temario
 
 
+## 18. Influencia de la lubricación en las emisiones acústicas generadas por contacto entre dientes de engranaje
+#### Descripción
+El objetivo es determinar experimentalmente cómo cambian las emisiones acústicas generadas por el contacto seco entre engranajes al incluir la lubricación. Usando un banco de ensayos ya construido, se plantea realizar mediciones bajo diferentes condiciones de lubricación y carga. Los resultados deberán compararse con la teoría y con otras investigaciones de la literatura. Incentivo económico disponible.
+#### Objetivo general 
+#### Temario
+- Revisión bibliográfica
+- Preparación de componentes para experimentos
+- Análisis estadístico de resultados
+- Análisis de forma de onda y espectros
+
+## 18. Influencia de fallas en las emisiones acústicas generadas por contacto entre dientes de engranaje
+#### Descripción
+El objetivo es determinar experimentalmente cómo cambian las emisiones acústicas generadas por el contacto seco entre engranajes ante la presencia de una falla. Usando un banco de ensayos ya construido, se plantea realizar mediciones bajo diferentes cargas y tamaños de falla. Los resultados deberán compararse con la teoría y con otras investigaciones de la literatura. Incentivo económico disponible.
+#### Objetivo general 
+#### Temario
+- Revisión bibliográfica
+- Preparación de componentes para experimentos
+- Análisis estadístico de resultados
+- Análisis de forma de onda y espectros
+
+## 17. Estudio experimental de las emisiones acústicas generadas por fricción deslizante
+#### Descripción 
+El objetivo es validar experimentalmente un modelo teórico de las emisiones acústicas generadas por fricción deslizante seca. El trabajo considera la fabricación de un banco de ensayos sencillo para realizar experimentos. Los resultados experimentales se compararán con la predicción de un modelo analítico predefinido de la literatura. Incentivo económico disponible.
+#### Objetivo general 
+#### Temario
+- Revisión bibliográfica
+- Diseño y fabricación de banco de ensayo sencillo
+- Realización de experimentos
+- Comparación de resultados con modelo de la literatura
+
+## 17. Estudio experimental de las emisiones acústicas generadas por fricción rodante
+#### Descripción 
+El objetivo es validar experimentalmente un modelo teórico de las emisiones acústicas generadas por fricción rodante seca. El trabajo considera la fabricación de un banco de ensayos sencillo para realizar experimentos. Los resultados experimentales se compararán con la predicción de un modelo analítico predefinido de la literatura. Incentivo económico disponible.
+#### Objetivo general 
+#### Temario
+- Revisión bibliográfica
+- Diseño y fabricación de banco de ensayo sencillo
+- Realización de experimentos
+- Comparación de resultados con modelo de la literatura
 
 (*): Temas a desarrollar en el marco de proyecto FONDECYT

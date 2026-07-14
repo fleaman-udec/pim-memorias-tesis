@@ -2,6 +2,54 @@
 Temas disponibles para Proyectos de Ingeniería Mecánica, Memorias de Título y Tesis de Magíster. Otros temas a convenir. 
 Contacto al correo fleaman@udec.cl
 
+Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
+#### Descripción
+#### Objetivo general
+#### Objetivos específicos
+* Implementar montaje y puesta en marcha de banco de ensayos para engranajes previamente diseñado, incluyendo soporte para tacómetro.
+* Generar engranes de prueba con defectos de tipo grieta, desgaste y picadura, con al menos tres tamaños distintos para cada tipo de defecto.
+* Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
+* Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
+
+Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
+#### Descripción
+#### Objetivo general
+#### Objetivos específicos
+* Implementar mejoras sobre banco de ensayos para rodamientos previamente construido, incluyendo soporte para tacómetro.
+* Generar al menos cuatro rodamientos de prueba con defectos de tipo picadura en distintas posiciones.
+* Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
+* Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
+
+Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
+#### Descripción
+#### Objetivo general
+#### Objetivos específicos
+* Implementar banco de ensayos para uniones apernadas utilizando motor de vibración y placa perforada.
+* Realizar mediciones de emisión acústica y termografía para distintas condiciones, incluyendo: posición del perno flojo, nivel de apriete y fuerza del motor.
+* Analizar estadísticamente los datos medidos para las distintas condiciones.
+* Proponer algoritmo de localización de perno flojo en base al análisis y evaluar su desempeño.
+
+Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
+#### Descripción
+#### Objetivo general
+#### Objetivos específicos
+* Determinar las curvas de ganancia de preamplificadores de audio disponibles usando generador de señales y osciloscopio
+* Proponer modificaciones al sistema de preamplificación electrónico para mejorar medición de audio en rango ultrasónico.
+* Implementar mejoras sobre banco de ensayos para fricción del tipo plato giratorio sobre plato fijo.
+* Medir ultrasonido aerotransportado para detección de pérdida de lubricación en banco de ensayos.
+
+
+Desarrollo de módulos de medición inalámbrica de variables físicas basados en ESP32.
+#### Descripción
+#### Objetivo general
+#### Objetivos específicos
+
+Medición del movimiento vertical en vehículos mediante UAV instrumentado con proximitores ultrasónicos.
+#### Descripción
+#### Objetivo general
+#### Objetivos específicos
+
+<!--  
 ## 1. Un método para selección de wavelet madre en el análisis de emisiones acústicas mediante la transformada wavelet
 #### Descripción
 En el análisis de emisiones acústicas (AE) en materiales, las herramientas basadas en la transformada wavelet tienen la capacidad de generar mejores resultados que herramientas basadas en la transformada Fourier. Sin embargo, un paso importante dentro de este análisis es la selección de la wavelet madre a utilizar. Esto es clave para obtener resultados satisfactorios, ya que una incorrecta selección de la wavelet madre puede llevar a conclusiones incorrectas. En el trabajo se evaluará un método de selección de wavelet madre basado en fuentes de AE del tipo Hsu-Nielsen.
@@ -213,6 +261,8 @@ El objetivo es validar experimentalmente un modelo teórico de las emisiones ac�
 #### Temario
 - Revisión bibliográfica
 - Diseño y fabricación de banco de ensayo sencillo
+
+-->
 - Realización de experimentos
 - Comparación de resultados con modelo de la literatura
 

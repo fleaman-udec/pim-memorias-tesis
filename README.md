@@ -2,7 +2,7 @@
 Temas disponibles para Proyectos de Ingeniería Mecánica, Memorias de Título y Tesis de Magíster. Otros temas a convenir. 
 Contacto al correo fleaman@udec.cl
 
-1. Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
+## Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
 #### Descripción
 Los engranajes son componentes críticos en trenes de transmisión industriales y su falla puede causar paradas costosas o accidentes. Aunque existen métodos de diagnóstico basados en vibración y emisión acústica, la relación entre el tipo y tamaño de la falla y la firma de la señal medida no está completamente caracterizada, especialmente para defectos incipientes. Este trabajo busca generar un conjunto de datos experimentales controlado, con fallas de grieta, desgaste y picadura en distintos tamaños, que permita entender cómo evolucionan las señales de vibración y emisión acústica a medida que la falla progresa, sirviendo de base para futuros algoritmos de diagnóstico.
 #### Objetivo general
@@ -14,7 +14,7 @@ Caracterizar experimentalmente las señales de vibración y emisión acústica a
 * Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
 
 
-2. Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
+## Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
 #### Descripción
 Los rodamientos son uno de los componentes con mayor tasa de falla en maquinaria rotativa, y la picadura (spalling) es uno de los modos de deterioro más comunes y estudiados. Sin embargo, la posición de la picadura (pista interna, externa, elementos rodantes) influye en la forma en que se manifiesta en las señales medidas, y esta relación no siempre está bien documentada de forma experimental y controlada. Este trabajo busca ampliar un banco de ensayos existente para generar rodamientos con picaduras en distintas posiciones, y así obtener datos de vibración y emisión acústica que permitan entender mejor cómo la ubicación del defecto afecta su firma diagnóstica.
 #### Objetivo general
@@ -27,7 +27,7 @@ Caracterizar experimentalmente las señales de vibración y emisión acústica a
 
 
 
-3. Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
+## Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
 #### Descripción
 El aflojamiento de pernos bajo carga cíclica es una causa frecuente de falla en estructuras y máquinas, y su detección temprana es difícil porque no siempre es visible ni genera cambios evidentes de vibración global. La emisión acústica y la termografía ofrecen la posibilidad de detectar micro-fricción y calentamiento local asociados al perno flojo, pero se requiere evidencia experimental sobre su sensibilidad ante distintas condiciones de apriete, posición del perno y nivel de excitación. Este trabajo busca generar esa evidencia y, a partir de ella, proponer un método capaz de localizar el perno flojo dentro de un arreglo.
 #### Objetivo general
@@ -38,7 +38,9 @@ Evaluar el aflojamiento de uniones apernadas bajo carga cíclica mediante emisi�
 * Analizar estadísticamente los datos medidos para las distintas condiciones.
 * Proponer algoritmo de localización de perno flojo en base al análisis y evaluar su desempeño.
 
-4. Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
+
+
+## Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
 #### Descripción
 Los sistemas comerciales de medición de ultrasonido aerotransportado para diagnóstico de lubricación suelen tener un costo elevado, lo que limita su adopción en aplicaciones industriales de menor escala. Existen transductores de bajo costo capaces de captar señal en rango ultrasónico, pero su desempeño depende fuertemente de la etapa de preamplificación, que normalmente no está optimizada para esta aplicación. Este trabajo busca caracterizar y mejorar electrónicamente la preamplificación disponible, para luego validar su capacidad de detectar pérdida de lubricación en un banco de fricción, como paso hacia una alternativa de bajo costo a los sistemas comerciales.
 #### Objetivo general
@@ -50,7 +52,8 @@ Desarrollar un sistema de medición de ultrasonido aerotransportado de bajo cost
 * Medir ultrasonido aerotransportado para detección de pérdida de lubricación en banco de ensayos.
 
 
-5. Desarrollo de módulos de medición inalámbrica de variables físicas basados en ESP32.
+
+## Desarrollo de módulos de medición inalámbrica de variables físicas basados en ESP32.
 #### Descripción
 La instrumentación de mediciones mecánicas suele requerir sistemas de adquisición cableados, costosos y poco flexibles para montajes distribuidos o en equipos rotativos. Los microcontroladores ESP32 permiten diseñar módulos de medición inalámbrica compactos y de bajo costo, pero se requiere desarrollo específico de hardware (PCB, carcasa) y software para cada tipo de variable física de interés. Este trabajo busca diseñar, construir y calibrar módulos para aceleración, deformación y temperatura, y evaluarlos en aplicaciones típicas de ingeniería mecánica, como alternativa flexible a los sistemas de adquisición tradicionales.
 #### Objetivo general
@@ -62,7 +65,7 @@ Desarrollar y validar módulos de medición inalámbrica basados en ESP32 para a
 * Probar los prototipos en aplicaciones típicas de ingeniería mecánica.
 
 
-6. (No disponible) Integración multimodal de imágenes RGB y emisiones acústicas para la evaluación automatizada de defectos estructurales en metales mediante redes neuronales profundas.
+## (No disponible) Integración multimodal de imágenes RGB y emisiones acústicas para la evaluación automatizada de defectos estructurales en metales mediante redes neuronales profundas.
 #### Descripción
 El monitoreo de la propagación de grietas por fatiga se realiza habitualmente con técnicas ópticas o con emisión acústica de forma independiente, cada una con limitaciones: la primera requiere línea de vista directa y no captura fenómenos internos, mientras que la segunda es sensible a ruido y de difícil interpretación aislada. La combinación de ambas modalidades mediante deep learning podría aportar información complementaria y mejorar la estimación de severidad del daño respecto a usar cada técnica por separado. Este trabajo busca implementar un sistema de adquisición sincronizada y desarrollar un modelo que integre ambas señales, evaluando si efectivamente supera el desempeño de los enfoques individuales.
 #### Objetivo general

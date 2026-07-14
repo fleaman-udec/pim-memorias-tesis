@@ -2,36 +2,47 @@
 Temas disponibles para Proyectos de Ingeniería Mecánica, Memorias de Título y Tesis de Magíster. Otros temas a convenir. 
 Contacto al correo fleaman@udec.cl
 
-Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
+1. Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
 #### Descripción
+Los engranajes son componentes críticos en trenes de transmisión industriales y su falla puede causar paradas costosas o accidentes. Aunque existen métodos de diagnóstico basados en vibración y emisión acústica, la relación entre el tipo y tamaño de la falla y la firma de la señal medida no está completamente caracterizada, especialmente para defectos incipientes. Este trabajo busca generar un conjunto de datos experimentales controlado, con fallas de grieta, desgaste y picadura en distintos tamaños, que permita entender cómo evolucionan las señales de vibración y emisión acústica a medida que la falla progresa, sirviendo de base para futuros algoritmos de diagnóstico.
 #### Objetivo general
+Caracterizar experimentalmente las señales de vibración y emisión acústica asociadas a distintos tipos y severidades de falla en engranajes, bajo diversas condiciones de operación.
 #### Objetivos específicos
 * Implementar montaje y puesta en marcha de banco de ensayos para engranajes previamente diseñado, incluyendo soporte para tacómetro.
 * Generar engranes de prueba con defectos de tipo grieta, desgaste y picadura, con al menos tres tamaños distintos para cada tipo de defecto.
 * Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
 * Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
 
-Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
+
+2. Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
 #### Descripción
+Los rodamientos son uno de los componentes con mayor tasa de falla en maquinaria rotativa, y la picadura (spalling) es uno de los modos de deterioro más comunes y estudiados. Sin embargo, la posición de la picadura (pista interna, externa, elementos rodantes) influye en la forma en que se manifiesta en las señales medidas, y esta relación no siempre está bien documentada de forma experimental y controlada. Este trabajo busca ampliar un banco de ensayos existente para generar rodamientos con picaduras en distintas posiciones, y así obtener datos de vibración y emisión acústica que permitan entender mejor cómo la ubicación del defecto afecta su firma diagnóstica.
 #### Objetivo general
+Caracterizar experimentalmente las señales de vibración y emisión acústica asociadas a fallas de picadura en distintas posiciones de rodamientos, bajo diversas condiciones de operación.
 #### Objetivos específicos
 * Implementar mejoras sobre banco de ensayos para rodamientos previamente construido, incluyendo soporte para tacómetro.
 * Generar al menos cuatro rodamientos de prueba con defectos de tipo picadura en distintas posiciones.
 * Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
 * Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
 
-Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
+
+
+3. Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
 #### Descripción
+El aflojamiento de pernos bajo carga cíclica es una causa frecuente de falla en estructuras y máquinas, y su detección temprana es difícil porque no siempre es visible ni genera cambios evidentes de vibración global. La emisión acústica y la termografía ofrecen la posibilidad de detectar micro-fricción y calentamiento local asociados al perno flojo, pero se requiere evidencia experimental sobre su sensibilidad ante distintas condiciones de apriete, posición del perno y nivel de excitación. Este trabajo busca generar esa evidencia y, a partir de ella, proponer un método capaz de localizar el perno flojo dentro de un arreglo.
 #### Objetivo general
+Evaluar el aflojamiento de uniones apernadas bajo carga cíclica mediante emisión acústica y termografía, y proponer un algoritmo de localización del perno flojo.
 #### Objetivos específicos
 * Implementar banco de ensayos para uniones apernadas utilizando motor de vibración y placa perforada.
 * Realizar mediciones de emisión acústica y termografía para distintas condiciones, incluyendo: posición del perno flojo, nivel de apriete y fuerza del motor.
 * Analizar estadísticamente los datos medidos para las distintas condiciones.
 * Proponer algoritmo de localización de perno flojo en base al análisis y evaluar su desempeño.
 
-Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
+4. Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
 #### Descripción
+Los sistemas comerciales de medición de ultrasonido aerotransportado para diagnóstico de lubricación suelen tener un costo elevado, lo que limita su adopción en aplicaciones industriales de menor escala. Existen transductores de bajo costo capaces de captar señal en rango ultrasónico, pero su desempeño depende fuertemente de la etapa de preamplificación, que normalmente no está optimizada para esta aplicación. Este trabajo busca caracterizar y mejorar electrónicamente la preamplificación disponible, para luego validar su capacidad de detectar pérdida de lubricación en un banco de fricción, como paso hacia una alternativa de bajo costo a los sistemas comerciales.
 #### Objetivo general
+Desarrollar un sistema de medición de ultrasonido aerotransportado de bajo costo, optimizado en su etapa de preamplificación, para la detección de pérdida de lubricación en un banco de fricción plato-plato.
 #### Objetivos específicos
 * Determinar las curvas de ganancia de preamplificadores de audio disponibles usando generador de señales y osciloscopio
 * Proponer modificaciones al sistema de preamplificación electrónico para mejorar medición de audio en rango ultrasónico.
@@ -39,15 +50,37 @@ Medición de ultrasonido aerotransportado usando transductores de bajo costo par
 * Medir ultrasonido aerotransportado para detección de pérdida de lubricación en banco de ensayos.
 
 
-Desarrollo de módulos de medición inalámbrica de variables físicas basados en ESP32.
+5. Desarrollo de módulos de medición inalámbrica de variables físicas basados en ESP32.
 #### Descripción
+La instrumentación de mediciones mecánicas suele requerir sistemas de adquisición cableados, costosos y poco flexibles para montajes distribuidos o en equipos rotativos. Los microcontroladores ESP32 permiten diseñar módulos de medición inalámbrica compactos y de bajo costo, pero se requiere desarrollo específico de hardware (PCB, carcasa) y software para cada tipo de variable física de interés. Este trabajo busca diseñar, construir y calibrar módulos para aceleración, deformación y temperatura, y evaluarlos en aplicaciones típicas de ingeniería mecánica, como alternativa flexible a los sistemas de adquisición tradicionales.
 #### Objetivo general
+Desarrollar y validar módulos de medición inalámbrica basados en ESP32 para aceleración, deformación y temperatura, aplicables a problemas típicos de ingeniería mecánica.
 #### Objetivos específicos
+* Diseñar módulos de medición para aceleración, deformación y temperatura basados en ESP32, incluyendo layout en PCB, carcasas y conexiones.
+* Implementar prototipos de los tres módulos de medición integrando además el software respectivo para cada uno.
+* Calibrar los prototipos con respecto a otros instrumentos de referencia.
+* Probar los prototipos en aplicaciones típicas de ingeniería mecánica.
 
-Medición del movimiento vertical en vehículos mediante UAV instrumentado con proximitores ultrasónicos.
+
+6. (No disponible) Integración multimodal de imágenes RGB y emisiones acústicas para la evaluación automatizada de defectos estructurales en metales mediante redes neuronales profundas.
+#### Descripción
+El monitoreo de la propagación de grietas por fatiga se realiza habitualmente con técnicas ópticas o con emisión acústica de forma independiente, cada una con limitaciones: la primera requiere línea de vista directa y no captura fenómenos internos, mientras que la segunda es sensible a ruido y de difícil interpretación aislada. La combinación de ambas modalidades mediante deep learning podría aportar información complementaria y mejorar la estimación de severidad del daño respecto a usar cada técnica por separado. Este trabajo busca implementar un sistema de adquisición sincronizada y desarrollar un modelo que integre ambas señales, evaluando si efectivamente supera el desempeño de los enfoques individuales.
+#### Objetivo general
+Desarrollar un sistema de medición multimodal sincronizado y un modelo de deep learning que integre imágenes RGB y emisión acústica para la evaluación automatizada de severidad de defectos estructurales en metales.
+#### Objetivos específicos
+* Implementar sistema de medición sincronizado de imágenes y emisiones acústicas en software LabVIEW.
+* Fabricar probetas del tipo CT para ensayos de fatiga, verificando solución para montaje de transductor de emisión acústica.
+* Realizar ensayos de fatiga con medición en tiempo continuo de imágenes y emisión acústica para al menos 10 probetas.
+* Diseñar modelo de procesamiento de datos y red convolucional 2D para relacionar datos de imagen y emisión acústica con etiquetas de severidad de grieta.
+* Verificar si modelo integrado logra un mejor desempeño que modelos similares equivalentes para las técnicas por separado.
+
+
+<!-- 
+6. Medición del movimiento vertical en vehículos mediante UAV instrumentado con proximitores ultrasónicos.
 #### Descripción
 #### Objetivo general
 #### Objetivos específicos
+* 
 
 <!--  
 ## 1. Un método para selección de wavelet madre en el análisis de emisiones acústicas mediante la transformada wavelet

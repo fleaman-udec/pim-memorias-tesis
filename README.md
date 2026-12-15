@@ -2,43 +2,126 @@
 Temas disponibles para Proyectos de Ingeniería Mecánica, Memorias de Título y Tesis de Magíster. Otros temas a convenir. 
 Contacto al correo fleaman@udec.cl
 
-## Análisis experimental de vibraciones y emisión acústica en transmisión por engranajes para distintos tipos y tamaños de fallas.
+
+
+## (No disponible) Metodología para el análisis de órdenes sin tacómetro en el monitoreo de condición de engranajes
 #### Descripción
-Los engranajes son componentes críticos en trenes de transmisión industriales y su falla puede causar paradas costosas o accidentes. Aunque existen métodos de diagnóstico basados en vibración y emisión acústica, la relación entre el tipo y tamaño de la falla y la firma de la señal medida no está completamente caracterizada, especialmente para defectos incipientes. Este trabajo busca generar un conjunto de datos experimentales controlado, con fallas de grieta, desgaste y picadura en distintos tamaños, que permita entender cómo evolucionan las señales de vibración y emisión acústica a medida que la falla progresa, sirviendo de base para futuros algoritmos de diagnóstico.
+El análisis de órdenes permite comparar las vibraciones de una transmisión por engranajes a distintas velocidades de giro. Para aplicarlo se necesita una referencia de giro, que habitualmente se obtiene con un tacómetro. Cuando el eje es de difícil acceso, instalar ese sensor puede ser complicado. También este sensor puede fallar por distintos motivos. Este trabajo busca obtener la referencia de giro a partir de las vibraciones que ya se registran para el monitoreo de condición.
 #### Objetivo general
-Caracterizar experimentalmente las señales de vibración y emisión acústica asociadas a distintos tipos y severidades de falla en engranajes, bajo diversas condiciones de operación.
+Desarrollar y validar experimentalmente un método de análisis de órdenes sin tacómetro a partir de vibraciones de una transmisión por engranajes rectos en condiciones de operación sin fallas.
 #### Objetivos específicos
-* Implementar montaje y puesta en marcha de banco de ensayos para engranajes previamente diseñado, incluyendo soporte para tacómetro.
-* Generar engranes de prueba con defectos de tipo grieta, desgaste y picadura, con al menos tres tamaños distintos para cada tipo de defecto.
-* Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
-* Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
+* Simular señales de vibración mediante un modelo fenomenológico de una transmisión por engranajes rectos para estudiar la evolución de las componentes de giro y de engrane bajo distintos perfiles de velocidad.
+* Desarrollar un método que estime la velocidad angular de un eje de referencia a partir de las vibraciones y utilice esa estimación para obtener el espectro de órdenes.
+* Adquirir señales sincronizadas de vibración y velocidad angular en un banco de ensayos con engranajes sanos, bajo regímenes de velocidad constante y variable, a distintos niveles de carga y considerando influencia del montaje.
+* Evaluar el método propuesto frente a métodos existentes sin tacómetro y al análisis de órdenes basado en la medición tacométrica, cuantificando el error de estimación de velocidad y las diferencias en la posición y amplitud de las órdenes de interés.
 
 
-## Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
+## (No disponible) Medición de vibraciones mediante cámara de alta velocidad aplicada al diagnóstico de rodamientos
 #### Descripción
-Los rodamientos son uno de los componentes con mayor tasa de falla en maquinaria rotativa, y la picadura (spalling) es uno de los modos de deterioro más comunes y estudiados. Sin embargo, la posición de la picadura (pista interna, externa, elementos rodantes) influye en la forma en que se manifiesta en las señales medidas, y esta relación no siempre está bien documentada de forma experimental y controlada. Este trabajo busca ampliar un banco de ensayos existente para generar rodamientos con picaduras en distintas posiciones, y así obtener datos de vibración y emisión acústica que permitan entender mejor cómo la ubicación del defecto afecta su firma diagnóstica.
+En equipos donde es difícil montar un acelerómetro en el punto de interés, una cámara permite observar el movimiento de la carcasa sin contacto. Para el diagnóstico de rodamientos, la pregunta es si ese movimiento contiene información suficiente para distinguir un rodamiento sano de uno con falla. El trabajo busca determinar bajo qué condiciones de velocidad y carga esa diferencia puede identificarse a partir del video.
 #### Objetivo general
-Caracterizar experimentalmente las señales de vibración y emisión acústica asociadas a fallas de picadura en distintas posiciones de rodamientos, bajo diversas condiciones de operación.
+Evaluar la capacidad de una cámara de alta velocidad para reproducir las vibraciones medidas con un acelerómetro y distinguir entre rodamientos sanos y con falla bajo distintas condiciones de operación.
 #### Objetivos específicos
-* Implementar mejoras sobre banco de ensayos para rodamientos previamente construido, incluyendo soporte para tacómetro.
-* Generar al menos cuatro rodamientos de prueba con defectos de tipo picadura en distintas posiciones.
-* Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
-* Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
+* Adquirir videos de alta velocidad y señales de aceleración sincronizados en un banco de ensayos, con rodamientos sanos y con falla a distintas velocidades y cargas.
+* Obtener el desplazamiento vibratorio de la carcasa a partir del video y estimar la aceleración en la dirección de medición del acelerómetro.
+* Cuantificar el error entre la aceleración estimada a partir del video y la medida con el acelerómetro, comparando las formas de onda y los espectros en la banda de frecuencias común.
+* Evaluar qué indicadores de vibración extraídos del video permiten distinguir entre rodamientos sanos y con falla, y comparar su desempeño con el de los indicadores obtenidos del acelerómetro para cada condición de velocidad y carga.
 
 
 
-## Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
+
+
+## Estimación de la granulometría de partículas al interior de tambor rotatorio usando ultrasonido aerotransportado y aprendizaje supervisado
 #### Descripción
-El aflojamiento de pernos bajo carga cíclica es una causa frecuente de falla en estructuras y máquinas, y su detección temprana es difícil porque no siempre es visible ni genera cambios evidentes de vibración global. La emisión acústica y la termografía ofrecen la posibilidad de detectar micro-fricción y calentamiento local asociados al perno flojo, pero se requiere evidencia experimental sobre su sensibilidad ante distintas condiciones de apriete, posición del perno y nivel de excitación. Este trabajo busca generar esa evidencia y, a partir de ella, proponer un método capaz de localizar el perno flojo dentro de un arreglo.
+Conocer la granulometría mientras molinos de minería están en operación permitiría seguir los cambios en la distribución de tamaños sin extraer una muestra para cada estimación. El trabajo parte de la hipótesis de que las señales ultrasónicas registradas durante el movimiento de las partículas contienen información sobre su tamaño. La pregunta es si esa información permite estimar la granulometría con suficiente precisión cuando varían la velocidad de giro y el ruido de fondo.
+
 #### Objetivo general
-Evaluar el aflojamiento de uniones apernadas bajo carga cíclica mediante emisión acústica y termografía, y proponer un algoritmo de localización del perno flojo.
+Desarrollar y validar un método basado en ultrasonido aerotransportado y aprendizaje supervisado para estimar la granulometría de partículas en un tambor rotatorio bajo distintas condiciones de operación.
+
 #### Objetivos específicos
-* Implementar banco de ensayos para uniones apernadas utilizando motor de vibración y placa perforada.
-* Realizar mediciones de emisión acústica y termografía para distintas condiciones, incluyendo: posición del perno flojo, nivel de apriete y fuerza del motor.
-* Analizar estadísticamente los datos medidos para las distintas condiciones.
-* Proponer algoritmo de localización de perno flojo en base al análisis y evaluar su desempeño.
+* Implementar banco de ensayos de tambor rotatorio horizontal simulando molino SAG de minería de tamaño reducido.
+* Registrar señales ultrasónicas para distintas granulometrías de referencia y velocidades de giro, con repeticiones por condición de ensayo.
+* Desarrollar y comparar modelos de aprendizaje supervisado que estimen, a partir de las señales ultrasónicas, la proporción de material en cada intervalo de tamaño de partícula.
+* Cuantificar el error de estimación en ensayos independientes de los utilizados para entrenar los modelos y evaluar cómo varía con la velocidad de giro y el nivel de ruido de fondo.
 
 
+
+
+
+
+
+## Influencia de la temperatura en la medición de espesores por ultrasonido de tuberías de material polietileno
+#### Descripción
+Un medidor ultrasónico calcula el espesor a partir del tiempo de propagación y de la velocidad acústica configurada. Si la temperatura modifica esa velocidad y el ajuste del instrumento se mantiene fijo, una misma pared puede parecer más gruesa o más delgada. El trabajo busca determinar cuánto influye este efecto en tuberías de polietileno utilizadas en el transporte de relaves en minería y qué precisión puede recuperarse al corregir la medición por temperatura.
+
+#### Objetivo general
+Cuantificar el efecto de la temperatura sobre la medición ultrasónica del espesor de pared en muestras de tuberías de HDPE y UHMWPE entre aproximadamente 20 y 70 °C, y evaluar una corrección basada en la velocidad acústica de cada material.
+
+#### Objetivos específicos
+* Realizar mediciones ultrasónicas por pulso-eco a distintas temperaturas estabilizadas y establecer un espesor de referencia independiente del ultrasonido para cada condición, considerando la dilatación térmica de las muestras.
+* Determinar la relación entre la temperatura y la velocidad de propagación de las ondas longitudinales en cada material.
+* Cuantificar el error de espesor que se produce al mantener fija la velocidad acústica calibrada a 20 °C durante las mediciones a otras temperaturas.
+* Validar la corrección por temperatura en muestras distintas de las utilizadas para ajustarla y cuantificar cuánto reduce el error de medición.
+
+
+
+
+
+
+
+## Identificación del aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante aprendizaje profundo supervisado
+#### Descripción
+En arreglos de uniones apernadas interesa identificar qué perno empieza a aflojarse y cuánto ha perdido de apriete antes de que quede suelto. La dificultad es que la vibración de la placa también varía con la excitación del motor. El trabajo busca determinar si las vibraciones medidas en varios puntos permiten distinguir ambos efectos y orientar la inspección hacia los pernos que requieren revisión.
+
+#### Objetivo general
+Desarrollar y validar un método basado en vibraciones y aprendizaje profundo para estimar el nivel de apriete de cada perno y localizar el aflojamiento en una placa sometida a cargas cíclicas.
+
+#### Objetivos específicos
+* Implementar un banco de ensayos con un motor con masa excéntrica montado sobre una placa apernada e instrumentarlo con acelerómetros MEMS sincronizados, inicialmente uno cerca de cada perno.
+* Registrar vibraciones para distintos niveles de excitación por desbalance y configuraciones de apriete controladas que abarquen desde el torque nominal hasta la soltura, variando la ubicación de los pernos afectados.
+* Desarrollar modelos de aprendizaje profundo supervisado que utilicen las señales de los acelerómetros para estimar el torque de apriete de referencia de cada perno e identificar los pernos con apriete reducido o sueltos.
+* Evaluar los modelos en ensayos independientes, cuantificando el error de estimación por perno y la capacidad de localizar el aflojamiento bajo distintos niveles de excitación.
+
+
+
+
+
+## Monitoreo de salud estructural utilizando redes neuronales físicamente informadas entrenadas bajo condiciones sanas
+#### Descripción
+Una pérdida de rigidez puede ser una señal temprana de daño estructural. En operación, un aumento de la vibración también puede deberse a una fuerza de excitación mayor, por lo que la amplitud por sí sola es difícil de interpretar. Este trabajo busca determinar si, con fuerzas conocidas y una referencia obtenida en condición sana, es posible distinguir una pérdida de rigidez a partir de las amplitudes medidas con un acelerómetro.
+
+#### Objetivo general
+Desarrollar y validar un método para detectar pérdidas de rigidez en una barra en voladizo mediante una red neuronal físicamente informada, utilizando amplitudes de vibración medidas bajo excitación de frecuencia fija.
+
+#### Objetivos específicos
+* Implementar un banco de ensayos con una barra en voladizo excitada por un motor de velocidad fija y registrar la amplitud de aceleración para distintos niveles conocidos de fuerza centrífuga, obtenidos al variar la excentricidad.
+* Desarrollar y calibrar en condición sana una red neuronal que identifique la rigidez equivalente del primer modo de flexión como parámetro ajustable, con masa equivalente conocida y amortiguamiento asumido.
+* Reestimar la rigidez en ensayos independientes de la barra sana y con entallas de distinta profundidad en una posición fija, y evaluar si la pérdida estimada aumenta con la severidad del daño simulado y es consistente entre niveles de fuerza.
+* Comparar los resultados del modelo con mediciones directas de rigidez de la barra y con métodos convencionales basados en análisis de vibraciones
+
+
+
+
+
+
+## Transferencia de aprendizaje para el diagnóstico de fallas en máquinas rotatorias mediante vibraciones
+#### Descripción
+Poner en marcha un sistema de diagnóstico en una máquina nueva puede requerir varios ensayos para obtener ejemplos de cada falla. El trabajo busca aprovechar los datos que ya se tienen de otra máquina y determinar cuánto de ese aprendizaje se conserva al cambiar de equipo. Así se podrá estimar cuántos ensayos requiere la adaptación.
+
+#### Objetivo general
+Evaluar si un modelo entrenado con vibraciones de una máquina puede diagnosticar fallas en otra reduciendo la necesidad de datos etiquetados.
+
+#### Objetivos específicos
+* Implementar un banco de ensayos de máquinas rotatorias simplificado, con capacidad de inducir desbalanceamiento, desalineamiento y soltura.
+* Registrar vibraciones en cuatro condiciones de salud a distintas velocidades de giro, con repeticiones independientes, y entrenar un clasificador con los datos generados.
+* Evaluar el clasificador en la máquina de destino mediante transferencia directa, sin datos etiquetados de ese conjunto, y mediante el ajuste de parte del modelo con cantidades crecientes de datos etiquetados por condición.
+* Comparar el modelo adaptado con uno entrenado desde cero usando la misma cantidad de datos del conjunto de destino. 
+
+
+
+
+
+<!-- 
 
 ## Medición de ultrasonido aerotransportado usando transductores de bajo costo para evaluación de fricción.
 #### Descripción
@@ -78,7 +161,31 @@ Desarrollar un sistema de medición multimodal sincronizado y un modelo de deep 
 * Verificar si modelo integrado logra un mejor desempeño que modelos similares equivalentes para las técnicas por separado.
 
 
-<!-- 
+## Evaluación de aflojamiento en arreglo de uniones apernadas sometidas a carga cíclica mediante emisiones acústicas y termografía.
+#### Descripción
+El aflojamiento de pernos bajo carga cíclica es una causa frecuente de falla en estructuras y máquinas, y su detección temprana es difícil porque no siempre es visible ni genera cambios evidentes de vibración global. La emisión acústica y la termografía ofrecen la posibilidad de detectar micro-fricción y calentamiento local asociados al perno flojo, pero se requiere evidencia experimental sobre su sensibilidad ante distintas condiciones de apriete, posición del perno y nivel de excitación. Este trabajo busca generar esa evidencia y, a partir de ella, proponer un método capaz de localizar el perno flojo dentro de un arreglo.
+#### Objetivo general
+Evaluar el aflojamiento de uniones apernadas bajo carga cíclica mediante emisión acústica y termografía, y proponer un algoritmo de localización del perno flojo.
+#### Objetivos específicos
+* Implementar banco de ensayos para uniones apernadas utilizando motor de vibración y placa perforada.
+* Realizar mediciones de emisión acústica y termografía para distintas condiciones, incluyendo: posición del perno flojo, nivel de apriete y fuerza del motor.
+* Analizar estadísticamente los datos medidos para las distintas condiciones.
+* Proponer algoritmo de localización de perno flojo en base al análisis y evaluar su desempeño.
+
+
+## Análisis experimental de vibraciones y emisión acústica en rodamientos para distintos tipos de fallas.
+#### Descripción
+Los rodamientos son uno de los componentes con mayor tasa de falla en maquinaria rotativa, y la picadura (spalling) es uno de los modos de deterioro más comunes y estudiados. Sin embargo, la posición de la picadura (pista interna, externa, elementos rodantes) influye en la forma en que se manifiesta en las señales medidas, y esta relación no siempre está bien documentada de forma experimental y controlada. Este trabajo busca ampliar un banco de ensayos existente para generar rodamientos con picaduras en distintas posiciones, y así obtener datos de vibración y emisión acústica que permitan entender mejor cómo la ubicación del defecto afecta su firma diagnóstica.
+#### Objetivo general
+Caracterizar experimentalmente las señales de vibración y emisión acústica asociadas a fallas de picadura en distintas posiciones de rodamientos, bajo diversas condiciones de operación.
+#### Objetivos específicos
+* Implementar mejoras sobre banco de ensayos para rodamientos previamente construido, incluyendo soporte para tacómetro.
+* Generar al menos cuatro rodamientos de prueba con defectos de tipo picadura en distintas posiciones.
+* Realizar mediciones de vibración y emisión acústica para distintas condiciones de falla y condiciones de operación.
+* Analizar las formas de onda y espectros de las señales medidas para las distintas condiciones.
+
+
+
 6. Medición del movimiento vertical en vehículos mediante UAV instrumentado con proximitores ultrasónicos.
 #### Descripción
 #### Objetivo general
